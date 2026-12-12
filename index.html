@@ -1,21 +1,938 @@
-<!doctype html><html lang="lv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Tīmekļa vietņu izstrāde, biznesa procesu automatizācija un individuāli digitālie risinājumi Latvijā."><meta name="theme-color" content="#090c12"><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Crect%20width%3D%22100%22%20height%3D%22100%22%20rx%3D%2218%22%20fill%3D%22%23090c12%22%2F%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22b%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%2300c8ff%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230064f4%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Cpath%20fill%3D%22%23f5f7fb%22%20d%3D%22M12%209H62C88%209%2097%2036%2078%2047C102%2060%2091%2091%2067%2091H18L37%2076H65C81%2076%2081%2055%2065%2055H55L36%2040H62C77%2040%2077%2024%2062%2024H30Z%22%2F%3E%3Cpath%20fill%3D%22url(%23b)%22%20d%3D%22M9%2017L59%2050L9%2084V67L35%2050L9%2033Z%22%2F%3E%3C%2Fsvg%3E"><title>BRAVO.DEV | Digitālie risinājumi</title><style>
-:root{color-scheme:dark;--bg:#0b0e15;--card:#141a26;--ink:#f3f5fa;--muted:#a9b5c8;--accent:#83aaff}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,sans-serif}a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:4px}.wrap{max-width:1120px;margin:auto;padding:0 28px}header{border-bottom:1px solid #252b38}nav{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:84px;flex-wrap:wrap}.logo{font-weight:850;font-size:25px;letter-spacing:-1px}.logo span,.accent{color:var(--accent)}.links,.langs,.actions{display:flex;gap:18px;align-items:center;flex-wrap:wrap}.links{font-size:14px;color:var(--muted)}button{font:inherit;cursor:pointer;background:transparent;color:var(--muted);border:0;padding:7px}button[aria-pressed=true]{color:var(--ink);border-bottom:2px solid var(--accent)}.hero{position:relative;padding:110px 0 90px;background:radial-gradient(ellipse at 85% 20%,#172b53 0,transparent 58%)}.eyebrow{color:var(--accent);font-size:12px;letter-spacing:2px;font-weight:700;text-transform:uppercase}h1{font-size:clamp(48px,8vw,100px);line-height:1.04;letter-spacing:-.065em;margin:24px 0}h2{font-size:clamp(30px,5vw,48px);letter-spacing:-.045em;line-height:1.15;margin:12px 0 30px}h3{margin:8px 0;font-size:22px}p{color:var(--muted);margin:0 0 22px}.hero p{max-width:670px;font-size:20px}.btn{display:inline-block;background:var(--accent);color:#09101e;font-weight:750;border-radius:8px;padding:13px 22px}.btn.alt{background:transparent;color:var(--ink);border:1px solid #43516c}section{padding:70px 0;border-top:1px solid #252b38}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.tile{background:var(--card);border:1px solid #252d3c;border-radius:16px;padding:28px}.tile p{margin:0}.num{font:14px monospace;color:var(--accent)}.tag{font-size:12px;letter-spacing:1px;color:var(--accent);text-transform:uppercase}.project a{display:inline-block;margin-top:18px;color:var(--accent)}.about{max-width:760px;font-size:19px}footer{padding:30px 0;color:var(--muted);font-size:13px;border-top:1px solid #252b38}@media(max-width:680px){.wrap{padding:0 20px}.hero{padding:65px 0}.grid{grid-template-columns:1fr}nav{padding:16px 0}.links{order:3;width:100%;gap:16px}section{padding:48px 0}.tile{padding:22px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}.contact-links a{overflow-wrap:anywhere;max-width:100%}.contact-links{gap:12px}
-:root{--bg:#090c12;--card:#111722;--ink:#f4f6fb;--muted:#a6b0c2;--accent:#94b6ff}
-body{font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.7}
-.wrap{max-width:1240px;padding-inline:40px}
-header{position:sticky;top:0;z-index:10;background:#090c12e8;backdrop-filter:blur(20px);border-color:#ffffff12}
-nav{min-height:80px}.logo{display:inline-flex;align-items:center;gap:0;font-size:23px;letter-spacing:-.06em}.logo:before{content:"";width:31px;height:31px;margin-right:11px;background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%2394b6ff'/%3E%3Cpath d='M11 9h11a6 6 0 0 1 4 11 6 6 0 0 1-3 11H11V9zm6 5v4h5a2 2 0 0 0 0-4zm0 9v3h6a1.5 1.5 0 0 0 0-3z' fill='%23090c12'/%3E%3C/svg%3E")}
-.links a{transition:color .2s}.links a:hover{color:white}.langs{gap:3px;padding:4px;border:1px solid #ffffff15;border-radius:10px;background:#ffffff04}.langs button{font-size:12px;padding:5px 9px;border-radius:6px;border:0}.langs button[aria-pressed=true]{background:#ffffff13;color:white;border:0}
-.hero{isolation:isolate;overflow:hidden;padding:clamp(90px,12vw,165px) 0;background:radial-gradient(ellipse at 82% 35%,#203b7045,transparent 58%),linear-gradient(120deg,#090c12,#0e1420)}
-.hero:before{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(#9bbaff0c 1px,transparent 1px),linear-gradient(90deg,#9bbaff0c 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(90deg,transparent 25%,black)}
-.hero:after{content:"";position:absolute;z-index:-1;width:420px;aspect-ratio:1;right:-60px;top:14%;border:1px solid #94b6ff23;border-radius:50%;box-shadow:0 0 0 42px #94b6ff07,0 0 0 85px #94b6ff05,0 0 0 130px #94b6ff04}
-.hero .eyebrow{display:flex;align-items:center;gap:10px}.hero .eyebrow:before{content:"";width:8px;height:8px;background:#94b6ff;border-radius:50%;box-shadow:0 0 16px #94b6ff}
-h1{font-size:clamp(42px,7.4vw,108px);font-weight:760;letter-spacing:-.075em;line-height:1.04;margin:30px 0}.hero .accent{background:linear-gradient(95deg,#b9ceff,#7297ed);background-clip:text;-webkit-background-clip:text;color:transparent}.hero p{max-width:640px;font-size:clamp(17px,2vw,20px);margin-bottom:34px}
-.btn{padding:14px 23px;border-radius:10px;font-size:14px;letter-spacing:.01em;box-shadow:0 5px 24px #6c97ff19;transition:transform .2s,background .2s,box-shadow .2s}.btn:hover{transform:translateY(-2px);background:#bfd1ff;box-shadow:0 8px 30px #6c97ff30}.btn.alt{background:#ffffff04;border-color:#ffffff24;box-shadow:none}.btn.alt:hover{background:#ffffff0d}
-section{padding:100px 0;border-color:#ffffff10;scroll-margin-top:85px}.eyebrow{font-size:11px;letter-spacing:.18em}h2{font-weight:720;font-size:clamp(32px,4.4vw,58px);margin:14px 0 42px}.grid{gap:20px}.tile{position:relative;padding:34px;border-radius:20px;background:linear-gradient(140deg,#151d2b,#10151e);border:1px solid #ffffff12;transition:border-color .25s,transform .25s,box-shadow .25s;overflow:hidden}.tile:hover{transform:translateY(-3px);border-color:#94b6ff50;box-shadow:0 15px 40px #0004}.tile h3{font-weight:650;letter-spacing:-.035em;font-size:25px;margin:18px 0 10px}.num{display:flex;align-items:center;justify-content:center;width:42px;height:42px;border:1px solid #94b6ff35;border-radius:12px;background:#94b6ff0b;font-size:13px}.tile p{max-width:480px}
-.project:before{content:"";display:block;height:130px;margin:-34px -34px 28px;background:radial-gradient(ellipse at 72% 45%,#658ce333,transparent 65%),repeating-linear-gradient(135deg,#ffffff06 0 1px,transparent 1px 18px),#101a2b;border-bottom:1px solid #ffffff10}.project:nth-child(2):before{background:radial-gradient(ellipse at 32% 45%,#70c8bb25,transparent 65%),repeating-linear-gradient(90deg,#ffffff08 0 1px,transparent 1px 24px),#101b25}.tag{display:inline-block;font-size:10px;letter-spacing:.09em;border:1px solid #94b6ff25;border-radius:20px;padding:4px 10px}.project a:hover{text-decoration:underline}
-#about{background:linear-gradient(100deg,#11182770,transparent)}.about{font-size:21px;max-width:800px}#contact .wrap{padding-top:45px;padding-bottom:45px;border:1px solid #94b6ff25;border-radius:24px;background:radial-gradient(ellipse at 100% 0%,#28416c44,transparent 65%),#101620;max-width:1160px}#contact{padding-inline:24px}#contact h2{margin-bottom:18px}#contact p{max-width:740px}.contact-links{margin-top:30px}footer{border-color:#ffffff10;padding:34px 0}
-@media(max-width:680px){.wrap{padding-inline:20px}nav{gap:10px;min-height:72px}.links{justify-content:space-between;font-size:12px;gap:8px}.logo{font-size:20px}.logo:before{width:26px;height:26px;margin-right:8px}.hero{padding:75px 0 85px}.hero:after{width:260px;right:-130px;opacity:.5}h1{font-size:clamp(38px,9vw,62px);overflow-wrap:anywhere}section{padding:65px 0;scroll-margin-top:120px}.tile{padding:24px}.project:before{margin:-24px -24px 24px;height:100px}#contact{padding-inline:14px}#contact .wrap{padding:30px 20px}.contact-links{align-items:stretch;flex-direction:column}.contact-links a{text-align:center}.about{font-size:18px}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
-.logo:before{display:none}.logo>svg{width:42px;height:42px;flex-shrink:0;margin-right:10px}.logo .wordmark{color:#f5f7fb;font-weight:800;letter-spacing:-.045em}.logo .brand-dot{color:#00a9ff}@media(max-width:680px){.logo>svg{width:34px;height:34px;margin-right:7px}}</style></head><body><header><nav class="wrap"><a class="logo" href="#" aria-label="BRAVO.DEV"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#00c8ff"/><stop offset="1" stop-color="#0064f4"/></linearGradient></defs><path fill="#f5f7fb" d="M12 9H62C88 9 97 36 78 47C102 60 91 91 67 91H18L37 76H65C81 76 81 55 65 55H55L36 40H62C77 40 77 24 62 24H30Z"/><path fill="url(#b)" d="M9 17L59 50L9 84V67L35 50L9 33Z"/></svg><span class="wordmark">BRAVO<span class="brand-dot">.</span>DEV</span></a><div class="links"><a href="#services" data-i="nav1"></a><a href="#projects" data-i="nav2"></a><a href="#about" data-i="nav3"></a><a href="#contact" data-i="nav4"></a></div><div class="langs" aria-label="Language"><button data-lang="lv">LV</button><button data-lang="en">EN</button><button data-lang="ru">RU</button></div></nav></header><main><div class="hero"><div class="wrap"><div class="eyebrow" data-i="eyebrow"></div><h1><span data-i="hero1"></span><br><span class="accent" data-i="hero2"></span></h1><p data-i="intro"></p><div class="actions"><a class="btn" href="#projects" data-i="cta1"></a><a class="btn alt" href="#contact" data-i="cta2"></a></div></div></div><section id="services"><div class="wrap"><div class="eyebrow" data-i="sec1"></div><h2 data-i="services"></h2><div class="grid" id="serviceGrid"></div></div></section><section id="projects"><div class="wrap"><div class="eyebrow" data-i="sec2"></div><h2 data-i="projects"></h2><div class="grid"><article class="tile project"><div class="tag" data-i="live"></div><h3>Fizioprakse.lv</h3><p data-i="project1"></p><a href="https://fizioprakse.lv" target="_blank" rel="noopener noreferrer" data-i="visit"></a></article><article class="tile project"><div class="tag" data-i="wip"></div><h3 data-i="crm"></h3><p data-i="project2"></p></article></div></div></section><section id="about"><div class="wrap"><div class="eyebrow" data-i="sec3"></div><h2 data-i="about"></h2><p class="about" data-i="bio"></p></div></section><section id="contact"><div class="wrap"><div class="eyebrow" data-i="sec4"></div><h2 data-i="contact"></h2><p data-i="contactText"></p><div class="actions contact-links"><a class="btn alt" href="https://github.com/vladoo7007" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a class="btn alt" href="mailto:bravov8331@gmail.com"><span data-i="emailLabel"></span> · bravov8331@gmail.com</a><a class="btn" href="https://wa.me/37128387714" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a></div></div></section></main><footer><div class="wrap">© 2026 BRAVO.DEV · <span data-i="country"></span></div></footer><script>
-const t={lv:{nav1:'Pakalpojumi',nav2:'Projekti',nav3:'Par mani',nav4:'Kontakti',eyebrow:'Digitālie risinājumi / Latvija',intro:'Izstrādāju tīmekļa vietnes un digitālus risinājumus, kas palīdz uzņēmumiem automatizēt ikdienas darbu un uzlabot klientu apkalpošanu.',cta1:'Apskatīt projektus',cta2:'Sazināties',services:'Ko es daru',projects:'Izvēlētie projekti',live:'Publicēts',wip:'Izstrādes procesā',project1:'Fizioterapijas prakses tīmekļa vietne ar pakalpojumu aprakstiem un pieraksta risinājumu.',project2:'Prakses vadības sistēmas projekts: pieraksti, darba plānošana un atskaites.',visit:'Apmeklēt vietni ↗',about:'Praktiska pieeja tehnoloģijām',bio:'Apvienoju pieredzi veselības aprūpē un biznesa procesu izpratni ar mākslīgā intelekta atbalstītu programmatūras izstrādi. Mans mērķis ir radīt saprotamus un praktiski lietojamus digitālos risinājumus.',contact:'Veidosim kaut ko noderīgu.',contactText:'Sazinieties ar mani pa e-pastu vai WhatsApp, lai apspriestu savu projektu. Ar maniem izstrādes projektiem varat iepazīties GitHub.',items:[['Tīmekļa izstrāde','Mūsdienīgas tīmekļa vietnes un lietotnes, kas pielāgotas dažādām ierīcēm.'],['CRM sistēmas','Pieraksti, klientu pārvaldība un atskaites.'],['Automatizācija','Darba procesu digitalizācija un ikdienas uzdevumu automatizācija.'],['MI integrācija','Mākslīgā intelekta rīki praktiskiem uzdevumiem.']]},en:{nav1:'Services',nav2:'Projects',nav3:'About',nav4:'Contact',eyebrow:'Digital development / Latvia',intro:'I build websites and custom digital solutions that help businesses automate everyday tasks and improve customer experiences.',cta1:'View projects',cta2:'Get in touch',services:'What I do',projects:'Selected projects',live:'Live project',wip:'In development',project1:'A physiotherapy practice website featuring service information and an appointment enquiry flow.',project2:'A practice management project for scheduling, workflows and reporting.',visit:'Visit website ↗',about:'Technology with a practical purpose',bio:'I combine healthcare experience and an understanding of business processes with AI-assisted software development. My focus is on clear, useful digital solutions for real-world tasks.',contact:'Let’s build something useful.',contactText:'Contact me by email or WhatsApp to discuss your project. Explore my development work on GitHub.',items:[['Web development','Responsive websites and web applications.'],['CRM systems','Scheduling, client management and reporting.'],['Automation','Digital workflows and less manual work.'],['AI integration','Artificial intelligence tools for practical tasks.']]},ru:{nav1:'Услуги',nav2:'Проекты',nav3:'Обо мне',nav4:'Контакты',eyebrow:'Цифровая разработка / Латвия',intro:'Разрабатываю сайты и индивидуальные цифровые решения, которые помогают бизнесу автоматизировать повседневные задачи и улучшать обслуживание клиентов.',cta1:'Смотреть проекты',cta2:'Связаться',services:'Чем я занимаюсь',projects:'Избранные проекты',live:'Опубликован',wip:'В разработке',project1:'Сайт физиотерапевтической практики с описанием услуг и системой обращения для записи.',project2:'Проект системы управления практикой: запись, планирование работы и отчётность.',visit:'Открыть сайт ↗',about:'Технологии для реальных задач',bio:'Объединяю опыт работы в здравоохранении и понимание бизнес-процессов с разработкой программного обеспечения при помощи ИИ. Моя цель — создавать понятные и полезные цифровые решения.',contact:'Создадим что-нибудь полезное.',contactText:'Свяжитесь со мной по электронной почте или в WhatsApp, чтобы обсудить ваш проект. С моими разработками можно ознакомиться на GitHub.',items:[['Веб-разработка','Адаптивные сайты и веб-приложения.'],['CRM-системы','Запись, управление клиентами и отчётность.'],['Автоматизация','Цифровые процессы и меньше ручной работы.'],['Интеграция ИИ','Инструменты искусственного интеллекта для практических задач.']]}};const extra={"lv":{"hero1":"Digitāli risinājumi.","hero2":"Reāli rezultāti.","sec1":"01 / PAKALPOJUMI","sec2":"02 / PORTFOLIO","sec3":"03 / PAR MANI","sec4":"04 / KONTAKTI","crm":"Veselības aprūpes CRM","country":"Latvija","title":"BRAVO.DEV | Digitālie risinājumi","desc":"Tīmekļa vietņu izstrāde, biznesa procesu automatizācija un individuāli digitālie risinājumi Latvijā.","language":"Valoda"},"en":{"hero1":"Digital solutions.","hero2":"Real results.","sec1":"01 / SERVICES","sec2":"02 / PORTFOLIO","sec3":"03 / ABOUT","sec4":"04 / CONTACT","crm":"Healthcare CRM","country":"Latvia","title":"BRAVO.DEV | Digital solutions","desc":"Web development, business automation and custom digital solutions in Latvia.","language":"Language"},"ru":{"hero1":"Цифровые решения.","hero2":"Реальные результаты.","sec1":"01 / УСЛУГИ","sec2":"02 / ПОРТФОЛИО","sec3":"03 / ОБО МНЕ","sec4":"04 / КОНТАКТЫ","crm":"CRM для медицинской практики","country":"Латвия","title":"BRAVO.DEV | Цифровые решения","desc":"Разработка сайтов, автоматизация бизнеса и индивидуальные цифровые решения в Латвии.","language":"Язык"}};for(const k of Object.keys(extra))Object.assign(t[k],extra[k]);t.lv.emailLabel="E-pasts";t.en.emailLabel="Email";t.ru.emailLabel="Почта";function lang(l){if(!t[l])l='lv';document.documentElement.lang=l;document.title=t[l].title;document.querySelector('meta[name="description"]').content=t[l].desc;document.querySelector(".langs").setAttribute("aria-label",t[l].language);document.querySelectorAll('[data-i]').forEach(e=>e.textContent=t[l][e.dataset.i]);document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===l)));const g=document.querySelector('#serviceGrid');g.replaceChildren();t[l].items.forEach(([a,b],i)=>{const e=document.createElement('article');e.className='tile';const n=document.createElement('div');n.className='num';n.textContent='0'+(i+1);const h=document.createElement('h3');h.textContent=a;const p=document.createElement('p');p.textContent=b;e.append(n,h,p);g.append(e)});try{localStorage.setItem('bravo-lang',l)}catch{}}document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>lang(b.dataset.lang)));let initial='lv';try{initial=localStorage.getItem('bravo-lang')||'lv'}catch{}lang(initial);</script></body></html>
+<!doctype html>
+<html lang="lv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tīmekļa vietņu izstrāde, biznesa procesu automatizācija un individuāli digitālie risinājumi Latvijā.">
+  <meta name="theme-color" content="#090c12">
+  <title>BRAVO.DEV | Digitālie risinājumi</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='b' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop stop-color='%2300C8FF'/%3E%3Cstop offset='1' stop-color='%230064F4'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath fill='%23f5f7fb' d='M12 9H62C88 9 97 36 78 47C102 60 91 91 67 91H18L37 76H65C81 76 81 55 65 55H55L36 40H62C77 40 77 24 62 24H30Z'/%3E%3Cpath fill='url(%23b)' d='M9 17L59 50L9 84V67L35 50L9 33Z'/%3E%3C/svg%3E">
+  <style>
+    :root{
+      color-scheme:dark;
+      --bg:#090c12;
+      --bg-soft:#0d121a;
+      --surface:#111722;
+      --surface-2:#151d2a;
+      --line:rgba(255,255,255,.09);
+      --line-strong:rgba(148,182,255,.28);
+      --ink:#f5f7fb;
+      --muted:#a5afc2;
+      --muted-2:#7e8797;
+      --accent:#94b6ff;
+      --accent-2:#00c8ff;
+      --accent-3:#0064f4;
+      --success:#7ae0b3;
+      --radius:22px;
+      --shadow:0 14px 40px rgba(0,0,0,.28);
+      --shadow-soft:0 8px 20px rgba(0,0,0,.18);
+      --max:1240px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font:16px/1.7 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+      background:
+        radial-gradient(circle at 15% 10%,rgba(0,100,244,.13),transparent 25%),
+        radial-gradient(circle at 85% 78%,rgba(0,200,255,.10),transparent 22%),
+        linear-gradient(180deg,#090c12,#0b1016 28%,#090c12 100%);
+      color:var(--ink);
+      -webkit-font-smoothing:antialiased;
+      text-rendering:optimizeLegibility;
+    }
+    body::before{
+      content:"";
+      position:fixed;inset:0;
+      background-image:
+        linear-gradient(rgba(148,182,255,.05) 1px,transparent 1px),
+        linear-gradient(90deg,rgba(148,182,255,.05) 1px,transparent 1px);
+      background-size:54px 54px;
+      mask-image:radial-gradient(circle at center, black 35%, transparent 85%);
+      opacity:.28;
+      pointer-events:none;
+      z-index:-2;
+    }
+    a{color:inherit;text-decoration:none}
+    button,input,textarea{font:inherit}
+    :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+    .wrap{max-width:var(--max);margin:0 auto;padding:0 34px}
+    .muted{color:var(--muted)}
+    .accent{background:linear-gradient(95deg,#d8e6ff,#89aefd 55%,#5e86e7);background-clip:text;-webkit-background-clip:text;color:transparent}
+
+    header{
+      position:sticky;top:0;z-index:40;
+      background:rgba(9,12,18,.78);
+      backdrop-filter:blur(18px);
+      border-bottom:1px solid rgba(255,255,255,.06);
+    }
+    nav{
+      min-height:84px;
+      display:flex;align-items:center;justify-content:space-between;
+      gap:18px;flex-wrap:wrap;
+    }
+    .logo{
+      display:inline-flex;align-items:center;gap:14px;
+      font-weight:850;font-size:25px;letter-spacing:-.05em;
+    }
+    .logo-mark{display:inline-flex;width:48px;height:48px;flex:0 0 48px}
+    .logo-mark svg{width:100%;height:100%;display:block;filter:drop-shadow(0 8px 20px rgba(0,100,244,.24))}
+    .logo-word{display:flex;align-items:baseline;gap:1px}
+    .logo-word .dot{color:var(--accent-2)}
+    .links,.langs,.hero-actions,.contact-actions,.hero-metrics{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+    .links a{
+      color:var(--muted);font-size:14px;
+      transition:color .2s ease;
+    }
+    .links a:hover{color:var(--ink)}
+    .langs{
+      gap:4px;padding:4px;
+      background:rgba(255,255,255,.03);
+      border:1px solid rgba(255,255,255,.08);
+      border-radius:12px;
+    }
+    .langs button{
+      border:0;background:transparent;color:var(--muted);
+      padding:7px 10px;border-radius:8px;cursor:pointer;
+      transition:background .2s ease,color .2s ease;
+    }
+    .langs button[aria-pressed="true"]{background:rgba(255,255,255,.08);color:var(--ink)}
+
+    .hero{
+      position:relative;
+      padding:92px 0 72px;
+      overflow:hidden;
+    }
+    .hero-shell{
+      display:grid;
+      grid-template-columns:minmax(0,1.15fr) minmax(320px,.85fr);
+      gap:28px;
+      align-items:stretch;
+    }
+    .hero-copy,
+    .hero-visual{
+      position:relative;
+      background:linear-gradient(180deg,rgba(18,24,35,.88),rgba(12,17,24,.92));
+      border:1px solid rgba(255,255,255,.08);
+      border-radius:28px;
+      box-shadow:var(--shadow);
+      overflow:hidden;
+    }
+    .hero-copy{padding:44px 42px}
+    .hero-copy::before,
+    .hero-visual::before{
+      content:"";position:absolute;inset:0;
+      background:radial-gradient(circle at top right,rgba(148,182,255,.14),transparent 30%);
+      pointer-events:none;
+    }
+    .eyebrow{
+      display:inline-flex;align-items:center;gap:10px;
+      color:var(--accent);font-size:12px;letter-spacing:.18em;
+      text-transform:uppercase;font-weight:700;
+      margin-bottom:10px;
+    }
+    .eyebrow::before{
+      content:"";width:8px;height:8px;border-radius:50%;background:var(--accent-2);
+      box-shadow:0 0 14px rgba(0,200,255,.7);
+    }
+    h1{
+      font-size:clamp(44px,7vw,94px);
+      line-height:1.02;
+      letter-spacing:-.07em;
+      margin:12px 0 22px;
+      max-width:720px;
+    }
+    .hero-copy p{
+      font-size:clamp(17px,2vw,20px);
+      color:var(--muted);
+      max-width:700px;
+      margin:0 0 26px;
+    }
+    .hero-points{
+      display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;
+      margin:30px 0 0;
+    }
+    .hero-point{
+      padding:16px 16px 15px;
+      background:rgba(255,255,255,.035);
+      border:1px solid rgba(255,255,255,.07);
+      border-radius:16px;
+    }
+    .hero-point strong{display:block;font-size:14px;margin-bottom:4px}
+    .hero-point span{display:block;color:var(--muted);font-size:13px;line-height:1.55}
+
+    .btn{
+      display:inline-flex;align-items:center;justify-content:center;gap:10px;
+      padding:14px 22px;border-radius:12px;font-weight:700;font-size:14px;
+      border:1px solid transparent;transition:transform .2s ease,background .2s ease,border-color .2s ease,box-shadow .2s ease;
+      box-shadow:0 10px 26px rgba(0,0,0,.15);
+    }
+    .btn:hover{transform:translateY(-2px)}
+    .btn.primary{
+      background:linear-gradient(135deg,#c8d9ff 0%,#8db0ff 35%,#5e86e7 100%);
+      color:#09101a;
+      box-shadow:0 12px 28px rgba(0,100,244,.24);
+    }
+    .btn.secondary{
+      background:rgba(255,255,255,.04);
+      color:var(--ink);
+      border-color:rgba(255,255,255,.12);
+    }
+
+    .hero-visual{padding:26px;display:grid;grid-template-rows:auto auto 1fr;gap:16px}
+    .brand-card{
+      padding:18px;
+      border-radius:22px;
+      border:1px solid rgba(255,255,255,.08);
+      background:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,.015));
+      box-shadow:var(--shadow-soft);
+    }
+    .brand-line{display:flex;align-items:center;gap:14px}
+    .brand-titles strong{display:block;font-size:28px;letter-spacing:-.05em}
+    .brand-titles span{display:block;font-size:13px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+    .signal{
+      display:inline-flex;align-items:center;gap:8px;color:var(--success);font-size:13px;font-weight:600;
+      padding:8px 11px;border-radius:999px;background:rgba(122,224,179,.08);border:1px solid rgba(122,224,179,.16);
+    }
+    .signal::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--success);box-shadow:0 0 12px rgba(122,224,179,.8)}
+    .visual-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+    .stat,.mock-card,.mock-terminal{
+      border-radius:20px;
+      border:1px solid rgba(255,255,255,.08);
+      background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,.015));
+    }
+    .stat{padding:18px}
+    .stat strong{display:block;font-size:13px;color:var(--muted);font-weight:600;margin-bottom:8px}
+    .stat b{font-size:30px;letter-spacing:-.05em;display:block;margin-bottom:4px}
+    .stat span{display:block;font-size:13px;color:var(--muted)}
+    .mock-card{padding:18px}
+    .mock-card .mini-title{font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:var(--accent);margin-bottom:8px}
+    .mock-card ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+    .mock-card li{
+      display:flex;justify-content:space-between;gap:10px;font-size:13px;color:var(--muted);
+      padding:8px 0;border-bottom:1px solid rgba(255,255,255,.06)
+    }
+    .mock-card li:last-child{border-bottom:0;padding-bottom:0}
+    .mock-card li strong{color:var(--ink);font-size:13px}
+    .mock-terminal{
+      padding:0;overflow:hidden;
+      min-height:220px;
+    }
+    .term-head{
+      display:flex;align-items:center;gap:7px;padding:12px 14px;border-bottom:1px solid rgba(255,255,255,.06);background:rgba(255,255,255,.025)
+    }
+    .term-dot{width:10px;height:10px;border-radius:50%;background:#ff6f7d}
+    .term-dot:nth-child(2){background:#f7c659}
+    .term-dot:nth-child(3){background:#53d689}
+    .term-body{padding:16px 18px 20px;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:13px;color:#d9e3f7}
+    .term-body .line{display:block;margin-bottom:8px;color:#a8b6d1}
+    .term-body .prompt{color:#7fd0ff}
+    .term-body .ok{color:#8fe8c0}
+    .term-body .hl{color:#e8f1ff}
+
+    section{padding:88px 0;border-top:1px solid rgba(255,255,255,.05);scroll-margin-top:90px}
+    section.compact{padding-top:72px}
+    .section-head{display:flex;justify-content:space-between;align-items:end;gap:18px;margin-bottom:30px}
+    .section-head p{margin:0;max-width:520px;color:var(--muted)}
+    h2{font-size:clamp(32px,4.8vw,58px);line-height:1.08;letter-spacing:-.055em;margin:14px 0 0}
+
+    .grid{display:grid;gap:18px}
+    .grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .card{
+      position:relative;
+      background:linear-gradient(180deg,rgba(18,24,35,.92),rgba(12,17,24,.94));
+      border:1px solid rgba(255,255,255,.07);
+      border-radius:24px;padding:28px;
+      box-shadow:var(--shadow-soft);
+      overflow:hidden;
+    }
+    .card::after{
+      content:"";position:absolute;inset:auto 0 0 0;height:2px;
+      background:linear-gradient(90deg,transparent,rgba(148,182,255,.65),transparent);
+      opacity:.55;
+    }
+    .card:hover{border-color:var(--line-strong)}
+    .num{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:13px;color:var(--accent)}
+    .card h3{font-size:24px;line-height:1.15;letter-spacing:-.03em;margin:12px 0 10px}
+    .card p{margin:0;color:var(--muted)}
+
+    .project-card{display:grid;gap:18px}
+    .project-preview{
+      height:174px;border-radius:18px;overflow:hidden;
+      border:1px solid rgba(255,255,255,.08);
+      background:
+        radial-gradient(circle at 80% 15%,rgba(148,182,255,.35),transparent 25%),
+        linear-gradient(160deg,#172033 0%,#101724 55%,#0d1320 100%);
+      position:relative;
+    }
+    .project-preview.crm{
+      background:
+        radial-gradient(circle at 16% 22%,rgba(0,200,255,.22),transparent 22%),
+        linear-gradient(160deg,#162430 0%,#0f1620 60%,#0d131a 100%);
+    }
+    .project-preview.registry{
+      background:
+        radial-gradient(circle at 83% 28%,rgba(122,224,179,.18),transparent 22%),
+        linear-gradient(160deg,#1a212f 0%,#10161f 58%,#0b1118 100%);
+    }
+    .screen{
+      position:absolute;inset:18px;border-radius:16px;padding:16px;
+      background:rgba(255,255,255,.045);
+      border:1px solid rgba(255,255,255,.08);
+      display:flex;flex-direction:column;gap:10px
+    }
+    .screen .bar{height:12px;border-radius:999px;background:rgba(255,255,255,.11)}
+    .screen .bar.small{width:40%}.screen .bar.mid{width:62%}.screen .bar.long{width:82%}
+    .screen .row{display:grid;grid-template-columns:1.25fr .8fr;gap:10px;flex:1}
+    .screen .panel{background:rgba(255,255,255,.045);border-radius:12px;border:1px solid rgba(255,255,255,.06)}
+    .project-meta{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+    .badge{
+      display:inline-flex;align-items:center;gap:8px;
+      padding:7px 10px;border-radius:999px;font-size:12px;font-weight:700;
+      background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);color:var(--muted)
+    }
+    .badge.live{color:#dff7ea;background:rgba(122,224,179,.09);border-color:rgba(122,224,179,.18)}
+    .badge.wip{color:#e5edff;background:rgba(148,182,255,.08);border-color:rgba(148,182,255,.18)}
+    .project-list{margin:12px 0 0;padding:0;list-style:none;display:grid;gap:8px}
+    .project-list li{position:relative;padding-left:18px;color:var(--muted);font-size:14px}
+    .project-list li::before{content:"";position:absolute;left:0;top:.75em;width:7px;height:7px;border-radius:50%;background:var(--accent-2);box-shadow:0 0 10px rgba(0,200,255,.55)}
+
+    .chips{display:flex;gap:10px;flex-wrap:wrap}
+    .chip{
+      padding:10px 14px;border-radius:999px;
+      background:rgba(255,255,255,.04);
+      border:1px solid rgba(255,255,255,.08);
+      color:#dfe6f6;font-size:14px;font-weight:600
+    }
+
+    .process{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+    .process-step{
+      padding:22px;border-radius:22px;
+      background:linear-gradient(180deg,rgba(18,24,35,.86),rgba(12,17,24,.9));
+      border:1px solid rgba(255,255,255,.07)
+    }
+    .process-step .n{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;background:rgba(148,182,255,.11);color:var(--accent);font-weight:800;margin-bottom:16px}
+    .process-step h3{font-size:18px;margin:0 0 10px}
+    .process-step p{margin:0;color:var(--muted);font-size:14px}
+
+    .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:18px}
+    .about-copy{font-size:19px;color:var(--muted)}
+    .about-copy strong{color:var(--ink)}
+    .quote{
+      border-left:3px solid rgba(148,182,255,.45);
+      padding-left:18px;color:#dce4f6;font-size:18px;line-height:1.7;margin-top:18px
+    }
+
+    .contact-shell{
+      background:
+        radial-gradient(circle at 100% 0%,rgba(148,182,255,.16),transparent 28%),
+        linear-gradient(180deg,rgba(17,23,34,.95),rgba(12,17,24,.95));
+      border:1px solid rgba(148,182,255,.15);
+      border-radius:30px;padding:36px;box-shadow:var(--shadow)
+    }
+    .contact-grid{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center}
+    .contact-lead{font-size:18px;color:var(--muted);max-width:760px}
+    .contact-actions .btn{min-width:180px}
+
+    footer{padding:26px 0 38px;color:var(--muted-2);font-size:13px}
+
+    .floating-wa{
+      position:fixed;right:18px;bottom:18px;z-index:50;
+      display:inline-flex;align-items:center;gap:10px;
+      padding:12px 16px;border-radius:999px;
+      background:linear-gradient(135deg,#d8e6ff,#9fc0ff 35%,#6a93f5);
+      color:#09101a;font-weight:800;border:1px solid rgba(255,255,255,.2);
+      box-shadow:0 16px 34px rgba(0,100,244,.25)
+    }
+
+    [data-reveal]{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s ease}
+    [data-reveal].is-visible{opacity:1;transform:none}
+
+    @media (max-width: 1100px){
+      .hero-shell,.about-grid,.contact-grid{grid-template-columns:1fr}
+      .process{grid-template-columns:repeat(3,minmax(0,1fr))}
+      .hero-points{grid-template-columns:1fr}
+    }
+    @media (max-width: 860px){
+      .grid.two,.grid.three{grid-template-columns:1fr}
+      .visual-grid{grid-template-columns:1fr}
+      .process{grid-template-columns:1fr 1fr}
+      .section-head{display:block}
+      .section-head p{margin-top:16px}
+    }
+    @media (max-width: 680px){
+      .wrap{padding:0 20px}
+      nav{min-height:76px;padding:12px 0;gap:12px}
+      .links{order:3;width:100%;justify-content:space-between;gap:10px;font-size:12px}
+      .logo{font-size:22px}.logo-mark{width:40px;height:40px;flex-basis:40px}
+      .hero{padding:56px 0 48px}
+      .hero-copy,.hero-visual,.card,.contact-shell{padding:22px}
+      h1{font-size:clamp(38px,12vw,62px)}
+      .hero-copy p{font-size:16px}
+      section{padding:62px 0;scroll-margin-top:120px}
+      .process{grid-template-columns:1fr}
+      .contact-actions{width:100%}
+      .contact-actions .btn{width:100%}
+      .floating-wa span{display:none}
+    }
+    @media (prefers-reduced-motion: reduce){
+      html{scroll-behavior:auto}
+      *{transition:none!important}
+      [data-reveal]{opacity:1;transform:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="wrap">
+      <a class="logo" href="#top" aria-label="BRAVO.DEV home">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="brandBlue" x1="0" y1="0" x2="1" y2="1">
+                <stop stop-color="#00C8FF"/>
+                <stop offset="1" stop-color="#0064F4"/>
+              </linearGradient>
+            </defs>
+            <path fill="#f5f7fb" d="M12 9H62C88 9 97 36 78 47C102 60 91 91 67 91H18L37 76H65C81 76 81 55 65 55H55L36 40H62C77 40 77 24 62 24H30Z"/>
+            <path fill="url(#brandBlue)" d="M9 17L59 50L9 84V67L35 50L9 33Z"/>
+          </svg>
+        </span>
+        <span class="logo-word">BRAVO<span class="dot">.</span>DEV</span>
+      </a>
+      <div class="links">
+        <a href="#services" data-i="nav1"></a>
+        <a href="#projects" data-i="nav2"></a>
+        <a href="#tech" data-i="nav5"></a>
+        <a href="#process" data-i="nav6"></a>
+        <a href="#about" data-i="nav3"></a>
+        <a href="#contact" data-i="nav4"></a>
+      </div>
+      <div class="langs" aria-label="Language selector">
+        <button data-lang="lv">LV</button>
+        <button data-lang="en">EN</button>
+        <button data-lang="ru">RU</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-shell">
+        <div class="hero-copy" data-reveal>
+          <div class="eyebrow" data-i="eyebrow"></div>
+          <h1>
+            <span data-i="hero1"></span><br>
+            <span class="accent" data-i="hero2"></span>
+          </h1>
+          <p data-i="intro"></p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#projects" data-i="cta1"></a>
+            <a class="btn secondary" href="#contact" data-i="cta2"></a>
+          </div>
+          <div class="hero-points">
+            <div class="hero-point">
+              <strong data-i="heroPoint1Title"></strong>
+              <span data-i="heroPoint1Text"></span>
+            </div>
+            <div class="hero-point">
+              <strong data-i="heroPoint2Title"></strong>
+              <span data-i="heroPoint2Text"></span>
+            </div>
+            <div class="hero-point">
+              <strong data-i="heroPoint3Title"></strong>
+              <span data-i="heroPoint3Text"></span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-visual" data-reveal>
+          <div class="brand-card">
+            <div class="brand-line">
+              <span class="logo-mark" aria-hidden="true">
+                <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="brandBlue2" x1="0" y1="0" x2="1" y2="1">
+                      <stop stop-color="#00C8FF"/>
+                      <stop offset="1" stop-color="#0064F4"/>
+                    </linearGradient>
+                  </defs>
+                  <path fill="#f5f7fb" d="M12 9H62C88 9 97 36 78 47C102 60 91 91 67 91H18L37 76H65C81 76 81 55 65 55H55L36 40H62C77 40 77 24 62 24H30Z"/>
+                  <path fill="url(#brandBlue2)" d="M9 17L59 50L9 84V67L35 50L9 33Z"/>
+                </svg>
+              </span>
+              <div class="brand-titles">
+                <strong>BRAVO.DEV</strong>
+                <span data-i="brandSub"></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-metrics">
+            <span class="signal" data-i="statusLive"></span>
+          </div>
+
+          <div class="visual-grid">
+            <div class="stat">
+              <strong data-i="stat1Label"></strong>
+              <b data-i="stat1Value"></b>
+              <span data-i="stat1Text"></span>
+            </div>
+            <div class="stat">
+              <strong data-i="stat2Label"></strong>
+              <b data-i="stat2Value"></b>
+              <span data-i="stat2Text"></span>
+            </div>
+            <div class="mock-card">
+              <div class="mini-title" data-i="visualCardTitle"></div>
+              <ul>
+                <li><strong data-i="visualRow1L"></strong><span data-i="visualRow1R"></span></li>
+                <li><strong data-i="visualRow2L"></strong><span data-i="visualRow2R"></span></li>
+                <li><strong data-i="visualRow3L"></strong><span data-i="visualRow3R"></span></li>
+              </ul>
+            </div>
+            <div class="mock-terminal" aria-hidden="true">
+              <div class="term-head"><span class="term-dot"></span><span class="term-dot"></span><span class="term-dot"></span></div>
+              <div class="term-body">
+                <span class="line"><span class="prompt">$</span> <span data-i="terminal1"></span></span>
+                <span class="line ok" data-i="terminal2"></span>
+                <span class="line"><span class="prompt">$</span> <span data-i="terminal3"></span></span>
+                <span class="line hl" data-i="terminal4"></span>
+                <span class="line"><span class="prompt">$</span> <span data-i="terminal5"></span></span>
+                <span class="line ok" data-i="terminal6"></span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="services" class="compact">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <div>
+            <div class="eyebrow" data-i="sec1"></div>
+            <h2 data-i="services"></h2>
+          </div>
+          <p data-i="servicesLead"></p>
+        </div>
+        <div class="grid two" id="serviceGrid"></div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <div>
+            <div class="eyebrow" data-i="sec2"></div>
+            <h2 data-i="projects"></h2>
+          </div>
+          <p data-i="projectsLead"></p>
+        </div>
+        <div class="grid three">
+          <article class="card project-card" data-reveal>
+            <div class="project-preview">
+              <div class="screen">
+                <div class="bar long"></div>
+                <div class="bar mid"></div>
+                <div class="row"><div class="panel"></div><div class="panel"></div></div>
+              </div>
+            </div>
+            <div>
+              <div class="project-meta">
+                <span class="badge live" data-i="live"></span>
+                <span class="badge" data-i="projType1"></span>
+              </div>
+              <h3>Fizioprakse.lv</h3>
+              <p data-i="project1"></p>
+              <ul class="project-list" id="projectList1"></ul><a class="btn secondary" style="margin-top:18px" href="https://fizioprakse.lv" target="_blank" rel="noopener noreferrer" data-i="visitProject"></a>
+            </div>
+          </article>
+
+          <article class="card project-card" data-reveal>
+            <div class="project-preview crm">
+              <div class="screen">
+                <div class="bar small"></div>
+                <div class="bar mid"></div>
+                <div class="row"><div class="panel"></div><div class="panel"></div></div>
+              </div>
+            </div>
+            <div>
+              <div class="project-meta">
+                <span class="badge wip" data-i="wip"></span>
+                <span class="badge" data-i="projType2"></span>
+              </div>
+              <h3 data-i="crm"></h3>
+              <p data-i="project2"></p>
+              <ul class="project-list" id="projectList2"></ul>
+            </div>
+          </article>
+
+          <article class="card project-card" data-reveal>
+            <div class="project-preview registry">
+              <div class="screen">
+                <div class="bar mid"></div>
+                <div class="bar long"></div>
+                <div class="row"><div class="panel"></div><div class="panel"></div></div>
+              </div>
+            </div>
+            <div>
+              <div class="project-meta">
+                <span class="badge wip" data-i="wip"></span>
+                <span class="badge" data-i="projType3"></span>
+              </div>
+              <h3 data-i="project3Title"></h3>
+              <p data-i="project3"></p>
+              <ul class="project-list" id="projectList3"></ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="tech">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <div>
+            <div class="eyebrow" data-i="sec5"></div>
+            <h2 data-i="techTitle"></h2>
+          </div>
+          <p data-i="techLead"></p>
+        </div>
+        <div class="card" data-reveal>
+          <div class="chips" id="techChips"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="process">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <div>
+            <div class="eyebrow" data-i="sec6"></div>
+            <h2 data-i="processTitle"></h2>
+          </div>
+          <p data-i="processLead"></p>
+        </div>
+        <div class="process" id="processGrid"></div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap about-grid">
+        <div class="card" data-reveal>
+          <div class="eyebrow" data-i="sec3"></div>
+          <h2 data-i="about"></h2>
+          <p class="about-copy" data-i="bio"></p>
+          <div class="quote" data-i="quote"></div>
+        </div>
+        <div class="card" data-reveal>
+          <div class="eyebrow" data-i="sec7"></div>
+          <h3 data-i="whyTitle"></h3>
+          <ul class="project-list" id="whyList"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap contact-shell" data-reveal>
+        <div class="contact-grid">
+          <div>
+            <div class="eyebrow" data-i="sec4"></div>
+            <h2 data-i="contact"></h2>
+            <p class="contact-lead" data-i="contactText"></p>
+          </div>
+          <div class="contact-actions">
+            <a class="btn secondary" href="https://github.com/vladoo7007" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a class="btn secondary" href="mailto:bravov8331@gmail.com"><span data-i="emailLabel"></span> · bravov8331@gmail.com</a>
+            <a class="btn primary" href="https://wa.me/37128387714" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">© 2026 BRAVO.DEV · <span data-i="country"></span></div>
+  </footer>
+
+  <a class="floating-wa" href="https://wa.me/37128387714" target="_blank" rel="noopener noreferrer" aria-label="Contact on WhatsApp">
+    <span>WhatsApp</span> ↗
+  </a>
+
+  <script>
+    const t = {
+      lv: {
+        nav1: 'Pakalpojumi', nav2: 'Projekti', nav3: 'Par mani', nav4: 'Kontakti', nav5:'Tehnoloģijas', nav6:'Process',
+        eyebrow: 'Digitālie risinājumi / Latvija',
+        hero1: 'Digitāli risinājumi.', hero2: 'Reāli rezultāti.',
+        intro: 'Izstrādāju mūsdienīgas tīmekļa vietnes, biznesa procesu automatizāciju un individuālus digitālos risinājumus, kas palīdz uzņēmumiem strādāt skaidrāk, ātrāk un profesionālāk.',
+        cta1: 'Apskatīt projektus', cta2: 'Sazināties',
+        heroPoint1Title:'Web & UX', heroPoint1Text:'Responsīvas vietnes ar skaidru struktūru un pārliecinošu vizuālo tēlu.',
+        heroPoint2Title:'Automatizācija', heroPoint2Text:'Mazāk manuāla darba, vairāk loģikas un sakārtotu procesu.',
+        heroPoint3Title:'AI atbalsts', heroPoint3Text:'Praktiska mākslīgā intelekta izmantošana ikdienas uzdevumiem un darbplūsmām.',
+        brandSub:'Digital solutions', statusLive:'Zīmols ir aktīvs',
+        stat1Label:'Fokuss', stat1Value:'3', stat1Text:'galvenie virzieni: web, automatizācija, AI',
+        stat2Label:'Piegāde', stat2Value:'1', stat2Text:'skaidrs kontaktpunkts no idejas līdz rezultātam',
+        visualCardTitle:'Ko varu izveidot', visualRow1L:'Saiti', visualRow1R:'prezentācija + konversija', visualRow2L:'CRM', visualRow2R:'pieraksti + pārvaldība', visualRow3L:'Automatizāciju', visualRow3R:'procesi + AI atbalsts',
+        terminal1:'init project --brand bravo.dev', terminal2:'✓ Premium portfolio structure prepared', terminal3:'build modules --web --crm --automation', terminal4:'Selected stack: HTML, CSS, JavaScript, GitHub, AI workflows', terminal5:'deploy --github-pages', terminal6:'✓ Site is live and ready for scaling',
+        sec1:'01 / Pakalpojumi', services:'Ko es daru', servicesLead:'Veidoju digitālos risinājumus, kuros dizains, funkcionalitāte un praktiska biznesa jēga strādā kopā.',
+        sec2:'02 / Portfolio', projects:'Izvēlētie projekti', projectsLead:'Reāli projekti ar skaidru mērķi, biznesa pielietojumu un attīstības potenciālu.',
+        live:'Publicēts', wip:'Izstrādē', projType1:'Mājaslapa', projType2:'Web lietotne', projType3:'Automatizācija',
+        project1:'Fizioterapijas prakses vietne ar pakalpojumu aprakstiem, zīmola prezentāciju un pieraksta loģiku.',
+        project2:'Prakses vadības sistēmas projekts pierakstiem, darba plānošanai, pacientu uzskaitei un atskaitēm.',
+        project3Title:'Elektroniskie reģistri',
+        project3:'Digitāli reģistri un darba uzskaites risinājumi, kas samazina kļūdu risku un ietaupa laiku.',
+        sec5:'03 / Tehnoloģijas', techTitle:'Tehnoloģijas un instrumenti', techLead:'Izmantoju instrumentus, kas ir pietiekami jaudīgi un vienlaikus racionāli konkrētam uzdevumam.',
+        sec6:'04 / Process', processTitle:'Kā notiek sadarbība', processLead:'Strukturēts process palīdz virzīt projektu bez lieka haosa un neskaidrībām.',
+        sec3:'05 / Par mani', about:'Praktiska pieeja tehnoloģijām',
+        bio:'Apvienoju pieredzi <strong>veselības aprūpē</strong>, izpratni par <strong>biznesa procesiem</strong> un interesi par <strong>programmatūras izstrādi</strong>. Man svarīgi ne tikai uztaisīt skaistu rezultātu, bet radīt risinājumu, kas tiešām palīdz ikdienas darbā.',
+        quote:'Tehnoloģijām ir vērtība tad, ja tās risina reālas problēmas, nevis tikai izskatās iespaidīgi.',
+        sec7:'06 / Priekšrocība', whyTitle:'Kāpēc tas strādā',
+        sec4:'07 / Kontakti', contact:'Veidosim kaut ko noderīgu.',
+        contactText:'Ja tev vajag vietni, automatizāciju vai digitālu risinājumu, raksti man. Sāksim ar ideju un izveidosim praktisku rezultātu.',
+        emailLabel:'E-pasts', country:'Latvija', language:'Valoda',
+        serviceItems:[
+          ['Tīmekļa izstrāde','Mūsdienīgas un adaptīvas vietnes ar spēcīgu vizuālo iespaidu un skaidru struktūru.'],
+          ['CRM sistēmas','Pielāgotas sistēmas pierakstiem, klientu pārvaldībai un iekšējai uzskaitei.'],
+          ['Automatizācija','Digitāli procesi, kas samazina rutīnu un paātrina ikdienas darbu.'],
+          ['MI integrācija','Mākslīgā intelekta rīki praktiskiem uzdevumiem, satura un procesu atbalstam.']
+        ],
+        p1:['Pakalpojumu prezentācija','Pieraksta loģikas sagatavošana','Premium vizuālais tēls'],
+        p2:['Kalendārs un sloti','Procedūru uzskaite','Pārskati un darbplūsmas'],
+        p3:['Uzskaites struktūra','Mazāk manuālu kļūdu','Ātrāka ikdienas administrēšana'],
+        tech:['HTML5','CSS3','JavaScript','Responsive UI','GitHub Pages','Git','REST API','AI / LLM workflows','Content structure','UX thinking'],
+        process:[
+          ['01','Konsultācija','Noskaidrojam mērķi, auditoriju un to, kas projektam patiešām ir vajadzīgs.'],
+          ['02','Struktūra','Izveidoju loģiku, satura blokus un vizuālo virzienu.'],
+          ['03','Izstrāde','Top dizains, funkcionalitāte un visa tehniskā realizācija.'],
+          ['04','Publicēšana','Projekts tiek ievietots internetā un sagatavots lietošanai.'],
+          ['05','Attīstība','Pēc palaišanas iespējami uzlabojumi, automatizācija un paplašināšana.']
+        ],
+        why:[
+          'Reāla darba pieredze veselības aprūpē un procesu organizācijā.',
+          'Spēja domāt ne tikai par kodu, bet arī par praktisku pielietojumu.',
+          'AI izmantošana kā instruments efektīvākai izstrādei, nevis kā pašmērķis.',
+          'Mērķis — radīt skaidru, saprotamu un izmantojamu rezultātu.'
+        ]
+      },
+      en: {
+        nav1: 'Services', nav2: 'Projects', nav3: 'About', nav4: 'Contact', nav5:'Tech', nav6:'Process',
+        eyebrow: 'Digital solutions / Latvia',
+        hero1: 'Digital solutions.', hero2: 'Real results.',
+        intro: 'I create modern websites, business automation flows and custom digital tools that help companies work more clearly, faster and with a stronger professional image.',
+        cta1: 'View projects', cta2: 'Get in touch',
+        heroPoint1Title:'Web & UX', heroPoint1Text:'Responsive websites with clear structure and a confident visual identity.',
+        heroPoint2Title:'Automation', heroPoint2Text:'Less manual routine, more logic and better organised processes.',
+        heroPoint3Title:'AI support', heroPoint3Text:'Practical use of artificial intelligence in daily tasks and workflows.',
+        brandSub:'Digital solutions', statusLive:'Brand is active',
+        stat1Label:'Focus', stat1Value:'3', stat1Text:'core directions: web, automation, AI',
+        stat2Label:'Delivery', stat2Value:'1', stat2Text:'clear contact point from idea to result',
+        visualCardTitle:'What I build', visualRow1L:'Website', visualRow1R:'presentation + conversion', visualRow2L:'CRM', visualRow2R:'scheduling + management', visualRow3L:'Automation', visualRow3R:'processes + AI support',
+        terminal1:'init project --brand bravo.dev', terminal2:'✓ Premium portfolio structure prepared', terminal3:'build modules --web --crm --automation', terminal4:'Selected stack: HTML, CSS, JavaScript, GitHub, AI workflows', terminal5:'deploy --github-pages', terminal6:'✓ Site is live and ready for scaling',
+        sec1:'01 / Services', services:'What I do', servicesLead:'I build digital solutions where design, functionality and practical business value work together.',
+        sec2:'02 / Portfolio', projects:'Selected projects', projectsLead:'Real projects with a clear goal, business value and room for further growth.',
+        live:'Live', wip:'In development', projType1:'Website', projType2:'Web app', projType3:'Automation',
+        project1:'A physiotherapy practice website with service presentation, brand positioning and appointment logic.',
+        project2:'A practice management system for scheduling, workflow organisation, patient records and reporting.',
+        project3Title:'Electronic registers',
+        project3:'Digital register and workflow solutions that reduce errors and save time in everyday administration.',
+        sec5:'03 / Tech', techTitle:'Technology and tools', techLead:'I use tools that are powerful enough for the task while staying practical and efficient.',
+        sec6:'04 / Process', processTitle:'How collaboration works', processLead:'A structured process helps move a project forward without unnecessary chaos or confusion.',
+        sec3:'05 / About', about:'Technology with a practical purpose',
+        bio:'I combine experience in <strong>healthcare</strong>, an understanding of <strong>business processes</strong> and a growing focus on <strong>software development</strong>. My goal is not only to create something beautiful, but to build solutions that genuinely help in real work.',
+        quote:'Technology has real value when it solves actual problems, not when it only looks impressive.',
+        sec7:'06 / Advantage', whyTitle:'Why this works',
+        sec4:'07 / Contact', contact:'Let’s build something useful.',
+        contactText:'If you need a website, automation or a custom digital solution, send me a message. We start with the idea and turn it into a practical result.',
+        emailLabel:'Email', country:'Latvia', language:'Language',
+        serviceItems:[
+          ['Web development','Modern responsive websites with a strong visual presence and clear structure.'],
+          ['CRM systems','Custom systems for scheduling, client management and internal workflows.'],
+          ['Automation','Digital processes that reduce routine work and speed up daily operations.'],
+          ['AI integration','Artificial intelligence tools for practical tasks, content support and workflows.']
+        ],
+        p1:['Service presentation','Appointment enquiry logic','Premium visual identity'],
+        p2:['Calendar and slots','Procedure management','Reports and workflows'],
+        p3:['Clean register structure','Fewer manual mistakes','Faster everyday administration'],
+        tech:['HTML5','CSS3','JavaScript','Responsive UI','GitHub Pages','Git','REST API','AI / LLM workflows','Content structure','UX thinking'],
+        process:[
+          ['01','Consultation','We clarify the goal, the audience and what the project actually needs.'],
+          ['02','Structure','I define the logic, the content blocks and the visual direction.'],
+          ['03','Development','Design, functionality and technical implementation come together.'],
+          ['04','Launch','The project goes live and is prepared for real use.'],
+          ['05','Growth','After launch, the project can evolve through improvements and automation.']
+        ],
+        why:[
+          'Real-world experience in healthcare and process organisation.',
+          'Ability to think not only about code, but about practical business use.',
+          'AI is used as a productivity tool, not as a gimmick.',
+          'The target is a clear, understandable and usable result.'
+        ]
+      },
+      ru: {
+        nav1: 'Услуги', nav2: 'Проекты', nav3: 'Обо мне', nav4: 'Контакты', nav5:'Технологии', nav6:'Процесс',
+        eyebrow: 'Цифровые решения / Латвия',
+        hero1: 'Цифровые решения.', hero2: 'Реальные результаты.',
+        intro: 'Разрабатываю современные сайты, автоматизацию бизнес-процессов и индивидуальные цифровые инструменты, которые помогают компаниям работать понятнее, быстрее и выглядеть профессиональнее.',
+        cta1: 'Смотреть проекты', cta2: 'Связаться',
+        heroPoint1Title:'Web & UX', heroPoint1Text:'Адаптивные сайты с чёткой структурой и уверенной визуальной подачей.',
+        heroPoint2Title:'Автоматизация', heroPoint2Text:'Меньше ручной рутины, больше логики и упорядоченных процессов.',
+        heroPoint3Title:'AI‑поддержка', heroPoint3Text:'Практическое использование искусственного интеллекта в ежедневных задачах и рабочих процессах.',
+        brandSub:'Digital solutions', statusLive:'Бренд активен',
+        stat1Label:'Фокус', stat1Value:'3', stat1Text:'основные направления: web, автоматизация, AI',
+        stat2Label:'Подход', stat2Value:'1', stat2Text:'единая точка контакта от идеи до результата',
+        visualCardTitle:'Что я создаю', visualRow1L:'Сайт', visualRow1R:'презентация + конверсия', visualRow2L:'CRM', visualRow2R:'запись + управление', visualRow3L:'Автоматизация', visualRow3R:'процессы + AI-помощь',
+        terminal1:'init project --brand bravo.dev', terminal2:'✓ Premium portfolio structure prepared', terminal3:'build modules --web --crm --automation', terminal4:'Selected stack: HTML, CSS, JavaScript, GitHub, AI workflows', terminal5:'deploy --github-pages', terminal6:'✓ Site is live and ready for scaling',
+        sec1:'01 / Услуги', services:'Что я делаю', servicesLead:'Создаю цифровые решения, в которых дизайн, функциональность и практическая польза для бизнеса работают вместе.',
+        sec2:'02 / Портфолио', projects:'Избранные проекты', projectsLead:'Реальные проекты с понятной целью, бизнес-пользой и потенциалом для дальнейшего развития.',
+        live:'Опубликован', wip:'В разработке', projType1:'Сайт', projType2:'Веб-приложение', projType3:'Автоматизация',
+        project1:'Сайт физиотерапевтической практики с презентацией услуг, фирменной подачей и логикой записи.',
+        project2:'Проект системы управления практикой для записи, организации работы, учёта пациентов и отчётности.',
+        project3Title:'Электронные реестры',
+        project3:'Цифровые реестры и рабочие инструменты, которые уменьшают количество ошибок и экономят время на администрирование.',
+        sec5:'03 / Технологии', techTitle:'Технологии и инструменты', techLead:'Использую инструменты, которые достаточно сильны для задачи и при этом остаются рациональными и практичными.',
+        sec6:'04 / Процесс', processTitle:'Как строится работа', processLead:'Структурированный процесс помогает двигать проект без лишнего хаоса и непонимания.',
+        sec3:'05 / Обо мне', about:'Технологии для реальных задач',
+        bio:'Я объединяю опыт в <strong>здравоохранении</strong>, понимание <strong>бизнес-процессов</strong> и интерес к <strong>разработке программного обеспечения</strong>. Для меня важно не просто сделать красивый результат, а создать решение, которое действительно помогает в работе.',
+        quote:'Технологии имеют ценность тогда, когда решают реальные задачи, а не только выглядят эффектно.',
+        sec7:'06 / Преимущество', whyTitle:'Почему это работает',
+        sec4:'07 / Контакты', contact:'Давайте сделаем что-то полезное.',
+        contactText:'Если вам нужен сайт, автоматизация или индивидуальное цифровое решение — напишите мне. Начнём с идеи и превратим её в практический результат.',
+        emailLabel:'Почта', country:'Латвия', language:'Язык',
+        serviceItems:[
+          ['Веб-разработка','Современные адаптивные сайты с сильной визуальной подачей и ясной структурой.'],
+          ['CRM-системы','Индивидуальные системы для записи, управления клиентами и внутренних процессов.'],
+          ['Автоматизация','Цифровые процессы, которые сокращают рутину и ускоряют повседневную работу.'],
+          ['Интеграция AI','Инструменты искусственного интеллекта для практических задач, контента и рабочих процессов.']
+        ],
+        p1:['Презентация услуг','Логика обращения на запись','Премиальная визуальная подача'],
+        p2:['Календарь и слоты','Учёт процедур','Отчёты и рабочие процессы'],
+        p3:['Понятная структура учёта','Меньше ручных ошибок','Быстрее ежедневное администрирование'],
+        tech:['HTML5','CSS3','JavaScript','Responsive UI','GitHub Pages','Git','REST API','AI / LLM workflows','Content structure','UX thinking'],
+        process:[
+          ['01','Консультация','Определяем цель, аудиторию и то, что проекту действительно нужно.'],
+          ['02','Структура','Продумываю логику, блоки контента и визуальное направление.'],
+          ['03','Разработка','Собираются дизайн, функциональность и техническая реализация.'],
+          ['04','Запуск','Проект публикуется и подготавливается к реальному использованию.'],
+          ['05','Развитие','После запуска проект можно улучшать, автоматизировать и расширять.']
+        ],
+        why:[
+          'Реальный опыт в здравоохранении и организации рабочих процессов.',
+          'Умение думать не только о коде, но и о практической пользе для бизнеса.',
+          'AI используется как инструмент эффективности, а не как самоцель.',
+          'Цель — понятный, полезный и применимый на практике результат.'
+        ]
+      }
+    };
+
+    t.lv.visitProject='Apmeklēt vietni ↗';t.en.visitProject='Visit website ↗';t.ru.visitProject='Открыть сайт ↗';t.lv.brandSub='Digitālie risinājumi';t.ru.brandSub='Цифровые решения';t.lv.heroPoint1Title='Tīmekļa izstrāde un UX';t.lv.heroPoint3Title='MI atbalsts';t.lv.stat1Text='galvenie virzieni: tīmekļa izstrāde, automatizācija, MI';t.lv.visualRow3R='procesi + MI atbalsts';t.ru.heroPoint3Title='Поддержка ИИ';t.ru.stat1Text='основные направления: сайты, автоматизация, ИИ';t.ru.visualRow3R='процессы + ИИ';t.lv.terminal2='✓ Portfolio struktūra sagatavota';t.lv.terminal4='HTML, CSS, JavaScript, GitHub un MI rīki';t.lv.terminal6='✓ Vietne publicēta';t.ru.terminal2='✓ Структура портфолио подготовлена';t.ru.terminal4='HTML, CSS, JavaScript, GitHub и инструменты ИИ';t.ru.terminal6='✓ Сайт опубликован';
+    const serviceGrid = document.getElementById('serviceGrid');
+    const techChips = document.getElementById('techChips');
+    const processGrid = document.getElementById('processGrid');
+    const whyList = document.getElementById('whyList');
+    const projectList1 = document.getElementById('projectList1');
+    const projectList2 = document.getElementById('projectList2');
+    const projectList3 = document.getElementById('projectList3');
+
+    function fillSimpleList(el, items){
+      el.replaceChildren();
+      items.forEach(item => {
+        const li = document.createElement('li');
+        li.textContent = item;
+        el.appendChild(li);
+      });
+    }
+
+    function lang(l){
+      if(!t[l]) l = 'lv';
+      const data = t[l];
+      document.documentElement.lang = l;
+      document.title = {
+        lv:'BRAVO.DEV | Digitālie risinājumi',
+        en:'BRAVO.DEV | Digital solutions',
+        ru:'BRAVO.DEV | Цифровые решения'
+      }[l];
+      document.querySelector('meta[name="description"]').content = {
+        lv:'Tīmekļa vietņu izstrāde, biznesa procesu automatizācija un individuāli digitālie risinājumi Latvijā.',
+        en:'Web development, business automation and custom digital solutions in Latvia.',
+        ru:'Разработка сайтов, автоматизация бизнеса и индивидуальные цифровые решения в Латвии.'
+      }[l];
+      document.querySelector('.langs').setAttribute('aria-label', data.language);
+      document.querySelectorAll('[data-i]').forEach(el => {
+        const key = el.dataset.i;
+        if (data[key] !== undefined) el.innerHTML = data[key];
+      });
+      document.querySelectorAll('[data-lang]').forEach(btn => {
+        btn.setAttribute('aria-pressed', String(btn.dataset.lang === l));
+      });
+
+      serviceGrid.replaceChildren();
+      data.serviceItems.forEach((item, i) => {
+        const article = document.createElement('article');
+        article.className = 'card';
+        article.setAttribute('data-reveal','');
+        article.innerHTML = `
+          <div class="num">0${i+1}</div>
+          <h3>${item[0]}</h3>
+          <p>${item[1]}</p>
+        `;
+        serviceGrid.appendChild(article);
+      });
+
+      techChips.replaceChildren();
+      data.tech.forEach(label => {
+        const span = document.createElement('span');
+        span.className = 'chip';
+        span.textContent = label;
+        techChips.appendChild(span);
+      });
+
+      processGrid.replaceChildren();
+      data.process.forEach(step => {
+        const article = document.createElement('article');
+        article.className = 'process-step';
+        article.setAttribute('data-reveal','');
+        article.innerHTML = `<div class="n">${step[0]}</div><h3>${step[1]}</h3><p>${step[2]}</p>`;
+        processGrid.appendChild(article);
+      });
+
+      fillSimpleList(projectList1, data.p1);
+      fillSimpleList(projectList2, data.p2);
+      fillSimpleList(projectList3, data.p3);
+      fillSimpleList(whyList, data.why);
+
+      try{ localStorage.setItem('bravo-lang', l); }catch{}
+      initReveal();
+    }
+
+    function initReveal(){
+      const items = document.querySelectorAll('[data-reveal]');
+      if(!("IntersectionObserver" in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+        items.forEach(el => el.classList.add('is-visible'));
+        return;
+      }
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if(entry.isIntersecting){
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, {threshold:.12, rootMargin:'0px 0px -40px 0px'});
+      items.forEach(el => {
+        if(!el.classList.contains('is-visible')) observer.observe(el);
+      });
+    }
+
+    document.querySelectorAll('[data-lang]').forEach(btn => {
+      btn.addEventListener('click', () => lang(btn.dataset.lang));
+    });
+
+    let initial = 'lv';
+    try{ initial = localStorage.getItem('bravo-lang') || 'lv'; }catch{}
+    lang(initial);
+  </script>
+</body>
+</html>
