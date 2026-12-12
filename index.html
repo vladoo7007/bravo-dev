@@ -381,7 +381,7 @@
       *{transition:none!important}
       [data-reveal]{opacity:1;transform:none}
     }
-  </style>
+   .orbit-panel{display:flex;align-items:center;justify-content:center;min-height:450px;isolation:isolate;padding:0;background:radial-gradient(ellipse at 50% 48%,#193b674f,transparent 65%),#0b111c}.orbit-panel:before{display:none}.orbit-grid{position:absolute;inset:0;background-image:linear-gradient(#8eb9ff0a 1px,transparent 1px),linear-gradient(90deg,#8eb9ff0a 1px,transparent 1px);background-size:35px 35px;mask-image:radial-gradient(ellipse,black,transparent 75%)}#brandOrbit{width:100%;height:auto;max-height:650px;aspect-ratio:1;object-fit:contain;display:block;position:relative;touch-action:pan-y}.orbit-caption{position:absolute;bottom:24px;left:25px;right:25px;display:flex;align-items:center;gap:10px;font:12px ui-monospace,monospace;letter-spacing:.13em;color:#a9c5ff}.orbit-dot{width:7px;height:7px;background:#59caff;border-radius:50%;box-shadow:0 0 15px #59caff}.orbit-index{margin-left:auto;color:#7e8797}@media(max-width:680px){.orbit-panel{min-height:0;padding:0}.orbit-caption{bottom:15px;left:16px;right:16px}.hero-copy h1{overflow-wrap:anywhere}} </style>
 </head>
 <body>
   <header>
@@ -447,64 +447,7 @@
           </div>
         </div>
 
-        <aside class="hero-visual" data-reveal>
-          <div class="brand-card">
-            <div class="brand-line">
-              <span class="logo-mark" aria-hidden="true">
-                <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                  <defs>
-                    <linearGradient id="brandBlue2" x1="0" y1="0" x2="1" y2="1">
-                      <stop stop-color="#00C8FF"/>
-                      <stop offset="1" stop-color="#0064F4"/>
-                    </linearGradient>
-                  </defs>
-                  <path fill="#f5f7fb" d="M12 9H62C88 9 97 36 78 47C102 60 91 91 67 91H18L37 76H65C81 76 81 55 65 55H55L36 40H62C77 40 77 24 62 24H30Z"/>
-                  <path fill="url(#brandBlue2)" d="M9 17L59 50L9 84V67L35 50L9 33Z"/>
-                </svg>
-              </span>
-              <div class="brand-titles">
-                <strong>BRAVO.DEV</strong>
-                <span data-i="brandSub"></span>
-              </div>
-            </div>
-          </div>
-
-          <div class="hero-metrics">
-            <span class="signal" data-i="statusLive"></span>
-          </div>
-
-          <div class="visual-grid">
-            <div class="stat">
-              <strong data-i="stat1Label"></strong>
-              <b data-i="stat1Value"></b>
-              <span data-i="stat1Text"></span>
-            </div>
-            <div class="stat">
-              <strong data-i="stat2Label"></strong>
-              <b data-i="stat2Value"></b>
-              <span data-i="stat2Text"></span>
-            </div>
-            <div class="mock-card">
-              <div class="mini-title" data-i="visualCardTitle"></div>
-              <ul>
-                <li><strong data-i="visualRow1L"></strong><span data-i="visualRow1R"></span></li>
-                <li><strong data-i="visualRow2L"></strong><span data-i="visualRow2R"></span></li>
-                <li><strong data-i="visualRow3L"></strong><span data-i="visualRow3R"></span></li>
-              </ul>
-            </div>
-            <div class="mock-terminal" aria-hidden="true">
-              <div class="term-head"><span class="term-dot"></span><span class="term-dot"></span><span class="term-dot"></span></div>
-              <div class="term-body">
-                <span class="line"><span class="prompt">$</span> <span data-i="terminal1"></span></span>
-                <span class="line ok" data-i="terminal2"></span>
-                <span class="line"><span class="prompt">$</span> <span data-i="terminal3"></span></span>
-                <span class="line hl" data-i="terminal4"></span>
-                <span class="line"><span class="prompt">$</span> <span data-i="terminal5"></span></span>
-                <span class="line ok" data-i="terminal6"></span>
-              </div>
-            </div>
-          </div>
-        </aside>
+        <aside class="hero-visual orbit-panel" data-reveal aria-hidden="true"><div class="orbit-grid"></div><canvas id="brandOrbit" width="640" height="640"></canvas><div class="orbit-caption"><span class="orbit-dot"></span> BRAVO.DEV <span class="orbit-index">01 / 03</span></div></aside>
       </div>
     </section>
 
@@ -933,6 +876,8 @@
     let initial = 'lv';
     try{ initial = localStorage.getItem('bravo-lang') || 'lv'; }catch{}
     lang(initial);
-  </script>
+  
+(()=>{const c=document.getElementById('brandOrbit');if(!c)return;const ctx=c.getContext('2d');if(!ctx)return;const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;let px=0,py=0,rx=0,ry=0,visible=true,frame=0;const W=640;const pts=[],faces=[];const N=76,M=18;for(let i=0;i<N;i++){const u=i/N*Math.PI*2;for(let j=0;j<M;j++){const v=j/M*Math.PI*2;const R=119+28*Math.cos(3*u),a=30+8*Math.sin(3*u);pts.push([(R+a*Math.cos(v))*Math.cos(2*u),(R+a*Math.cos(v))*Math.sin(2*u),28*Math.sin(3*u)+a*Math.sin(v)]);faces.push([i*M+j,((i+1)%N)*M+j,((i+1)%N)*M+(j+1)%M,i*M+(j+1)%M]);}}function draw(t){const time=reduced?1:t*.00032;rx+=(px-rx)*.055;ry+=(py-ry)*.055;const ax=.58+ry*.55+Math.sin(time*.7)*.14,ay=time+rx*.65;const sx=Math.sin(ax),cx=Math.cos(ax),sy=Math.sin(ay),cy=Math.cos(ay);const p=pts.map(([x,y,z])=>{let X=x*cy+z*sy,Z=-x*sy+z*cy,Y=y*cx-Z*sx;Z=y*sx+Z*cx;const k=560/(560+Z);return [320+X*k,310+Y*k,Z,X,Y]});ctx.clearRect(0,0,W,W);const glow=ctx.createRadialGradient(320,310,25,320,310,270);glow.addColorStop(0,'rgba(40,117,240,.21)');glow.addColorStop(1,'rgba(0,100,244,0)');ctx.fillStyle=glow;ctx.fillRect(0,0,W,W);ctx.save();ctx.translate(320,310);ctx.rotate(-.25);for(let i=0;i<3;i++){ctx.beginPath();ctx.ellipse(0,0,208+i*22,95+i*15,0,0,Math.PI*2);ctx.strokeStyle='rgba(120,176,255,'+(.15-i*.035)+')';ctx.lineWidth=1;ctx.stroke();}ctx.restore();const sorted=faces.map(f=>({f,z:f.reduce((a,i)=>a+p[i][2],0)/4})).sort((a,b)=>b.z-a.z);for(const {f,z} of sorted){const a=p[f[0]],b=p[f[1]],d=p[f[3]];const ux=b[3]-a[3],uy=b[4]-a[4],uz=b[2]-a[2],vx=d[3]-a[3],vy=d[4]-a[4],vz=d[2]-a[2];const nx=uy*vz-uz*vy,ny=uz*vx-ux*vz,nz=ux*vy-uy*vx;const n=Math.hypot(nx,ny,nz)||1;const l=Math.abs((nx*.35-ny*.6+nz*.72)/n);const h=207+15*Math.sin(z*.012+time*.4);ctx.beginPath();f.forEach((i,j)=>j?ctx.lineTo(p[i][0],p[i][1]):ctx.moveTo(p[i][0],p[i][1]));ctx.closePath();ctx.fillStyle='hsl('+h+' 85% '+(16+l*57)+'%)';ctx.fill();ctx.strokeStyle='rgba(145,207,255,.16)';ctx.lineWidth=.55;ctx.stroke();}if(!reduced&&visible)frame=requestAnimationFrame(draw);}if(!reduced){c.addEventListener('pointermove',e=>{const b=c.getBoundingClientRect();px=(e.clientX-b.left)/b.width*2-1;py=(e.clientY-b.top)/b.height*2-1});c.addEventListener('pointerleave',()=>{px=py=0});if('IntersectionObserver'in window)new IntersectionObserver(es=>{const v=es[0].isIntersecting;if(v===visible)return;visible=v;if(v)frame=requestAnimationFrame(draw);else cancelAnimationFrame(frame)}).observe(c);}draw(0);})();
+</script>
 </body>
 </html>
